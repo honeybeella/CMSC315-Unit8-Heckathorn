@@ -51,4 +51,4 @@ Completing this assignment helped me understand how graphs represent relationshi
 
 One challenge was understanding how the queue determined the order in which nodes were visited. I worked through this by following the traversal step by step and observing how each neighboring node was added to the queue. Testing additional nodes and edge cases also helped me understand how the algorithm handled different situations.
 
-BFS and DFS both traverse graphs
+BFS and DFS both traverse graphs, but they approach the process differently. BFS explores neighboring nodes level by level, making it useful for finding the shortest path in an unweighted graph or identifying nearby connections in a recommendation system. DFS follows one path as deeply as possible before backtracking, making it useful for exploring connected components or discovering less obvious relationships. I found it helpful to see how choosing a different traversal strategy could change the results depending on what a program needed to accomplish.
